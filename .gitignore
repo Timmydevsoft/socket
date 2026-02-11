@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+.env
+.env.local
+dist/
+coverage/
+auth_service
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Build
+build/

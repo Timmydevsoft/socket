@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    
+    // --- PATH ALIAS CONFIGURATION ---
+    "baseUrl": ".", 
+    "paths": {
+      "@/*": ["./src/*"] 
+    },
+    "moduleResolution": "node", 
+    // --------------------------------
+    
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "sourceMap": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
